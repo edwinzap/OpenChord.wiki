@@ -36,8 +36,8 @@ Reading the songs is the most important part! We need to:
 * Show/hide components (tabs, comments,...)
 
 ## Style
-We want to be able to customize the display of a song. The customization will be set on 2 levels: globally and per song./
-The global display is modify via the settings menu./
+We want to be able to customize the display of a song. The customization will be set on 2 levels: globally and per song.\
+The global display is modify via the settings menu.\
 The per song display is set directly in the song reader. We can add a "Make default" button to update the global settings with the display settings of the current song. We can also add a "Reset" button to come back to the default display settings.\
 There are 3 customizable font parameters:
 * Size
@@ -45,11 +45,27 @@ There are 3 customizable font parameters:
 * Emphasis (bold or italic)
 * Family
 
-The size will have a min and max value to avoid unexpected behaviors. We can add a master text size to increase all size (like a zoom feature)./
-The user will be able to choose in a set of colors. Custom colors is not really useful./
-We can offer to choose between a few font families. This is a non essential feature. This parameter will be applied globally.
+The size will have a min and max value to avoid unexpected behaviors. We can add a master text size to increase all size (like a zoom feature).\
+The user will be able to choose in a set of colors. Custom colors is not really useful.\
+We can offer the possibility to choose between a few font families. This is a non essential feature. This parameter will be applied globally.
 
 ## Transpose
+This feature is really important! It allow the musician to change the key of the song. Here is some important things to consider:
+* Show the current key
+* Allow to choose the mode. Example: Bb or A#
+* Transpose by respecting the key. If it's a sharp key then every chord should be sharp. Example: we can transpose this: from C `C Am F G` to Ab `Ab Fm Db Eb` or G# `G# E#m C# D#`. This is how it should be. One problem: the double sharp/flat notation. Chordpro doesn't seem to allow that. If it's really not possible, we can transform the chord in the corresponding flat/sharp mode chord (ex: F## => G)
+* Add a reset button and/or show the original key
+* Transpose by key instead of steps. One step can be two keys (cf. the example with C, Ab and G#)
+
+## Auto-scroll / Page-turner
+This feature allow to automatically scroll down the page at a specific speed. Chordpro offer the duration meta-data that can be use to calculate the speed. If the duration is not specify, the user should be able to choose it (default value to 4:00). It would be also nice to have the possibility to increase/decrease the speed by a percentage. This is really interesting for training purpose.\
+We can also add a delay setting to delay the scrolling to allow the musician to be ready. We can also set a default delay (3 sec).
+
+## Extra's
+Chordpro offer 2 meta-datas we could use: capo and tempo.\
+One feature could be to select wich capo we want to use and transpose accordingly. Really useful to play a song wrote for a guitar on the piano (=> capo 0). Capo 0 could be a button to directly transpose to the right key.\
+We could use the tempo value to make a sound or a display change (flash, movement,...). Could be useful to know the speed of the song before starting to play (stress can make us going faster ^^)
+
 
 
 # Edit
