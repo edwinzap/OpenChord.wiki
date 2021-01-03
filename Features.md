@@ -45,9 +45,9 @@ There are 3 customizable font parameters:
 * Emphasis (bold or italic)
 * Family
 
-The size will have a min and max value to avoid unexpected behaviors./
+The size will have a min and max value to avoid unexpected behaviors. We can add a master text size to increase all size (like a zoom feature)./
 The user will be able to choose in a set of colors. Custom colors is not really useful./
-
+We can offer to choose between a few font families. This is a non essential feature. This parameter will be applied globally.
 
 ## Transpose
 
