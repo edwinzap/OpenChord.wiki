@@ -30,10 +30,10 @@ The songs will be sorted by default by title (a-z). We can add options to sort (
 
 # Read
 Reading the songs is the most important part! We need to:
-* Style every component of a chordpro
-* Transpose
-* Auto-scroll
-* Show/hide components (tabs, comments,...)
+* [Style every component of a chordpro](#style)
+* [Transpose](#transpose)
+* [Auto-scroll](#auto-scroll--page-turner)
+* [Show/hide components (tabs, comments,...)](#)
 
 ## Style
 We want to be able to customize the display of a song. The customization will be set on 2 levels: globally and per song.\
@@ -53,19 +53,18 @@ We can offer the possibility to choose between a few font families. This is a no
 This feature is really important! It allow the musician to change the key of the song. Here is some important things to consider:
 * Show the current key
 * Allow to choose the mode. Example: Bb or A#
-* Transpose by respecting the key. If it's a sharp key then every chord should be sharp. Example: we can transpose this: from C `C Am F G` to Ab `Ab Fm Db Eb` or G# `G# E#m C# D#`. This is how it should be. One problem: the double sharp/flat notation. Chordpro doesn't seem to allow that. If it's really not possible, we can transform the chord in the corresponding flat/sharp mode chord (ex: F## => G)
+* Transpose by respecting the key. If it's a sharp key then every chord should be sharp. Example: we can transpose this: from C `C Am F G` to Ab `Ab Fm Db Eb` or G# `G# E#m C# D#`. This is how it should be. One problem: the double sharp/flat notation. ChordPro doesn't seem to allow that. If it's really not possible, we can transform the chord in the corresponding flat/sharp mode chord (ex: F## => G)
 * Add a reset button and/or show the original key
 * Transpose by key instead of steps. One step can be two keys (cf. the example with C, Ab and G#)
 
 ## Auto-scroll / Page-turner
-This feature allow to automatically scroll down the page at a specific speed. Chordpro offer the duration meta-data that can be use to calculate the speed. If the duration is not specify, the user should be able to choose it (default value to 4:00). It would be also nice to have the possibility to increase/decrease the speed by a percentage. This is really interesting for training purpose.\
-We can also add a delay setting to delay the scrolling to allow the musician to be ready. We can also set a default delay (3 sec).
+This feature allow to automatically scroll down the page at a specific speed. ChordPro offer the duration meta-data that can be use to calculate the speed. If the duration is not specify, the user should be able to choose it (default value to 4:00). It would be also nice to have the possibility to increase/decrease the speed by a percentage. This is really interesting for training purpose.\
+We can also add a delay setting to delay the scrolling to allow the musician to be ready. We can also set a default delay (3 sec).\
+The page-turner is another possibility. A simple tap on the screen make it go one screen up/down. Nice if you don't like having the text moving all the time (but you need a hand). We could maybe link it to a pedal.
 
 ## Extra's
-Chordpro offer 2 meta-datas we could use: capo and tempo.\
-One feature could be to select wich capo we want to use and transpose accordingly. Really useful to play a song wrote for a guitar on the piano (=> capo 0). Capo 0 could be a button to directly transpose to the right key.\
+ChordPro offer 2 meta-data's we could use: capo and tempo.\
+One feature could be to select which capo we want to use and transpose accordingly. Really useful to play a song wrote for a guitar on the piano (=> capo 0). Capo 0 could be a button to directly transpose to the right key.\
 We could use the tempo value to make a sound or a display change (flash, movement,...). Could be useful to know the speed of the song before starting to play (stress can make us going faster ^^)
-
-
 
 # Edit
