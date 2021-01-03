@@ -2,3 +2,6 @@
 * [Project goals](Project-goals)
 * [Features](Features)
 # [Development](Development)
+* [Tools](Tools)
+* [Guidelines & best practices](Guidelines-&-best-practices)
+* [Mockups](Mockups)
