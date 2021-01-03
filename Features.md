@@ -33,7 +33,7 @@ Reading the songs is the most important part! We need to:
 * [Style every component of a chordpro](#style)
 * [Transpose](#transpose)
 * [Auto-scroll](#auto-scroll--page-turner)
-* [Show/hide components (tabs, comments,...)](#)
+* [Show/hide components (tabs, comments,...)](#showhide-elements)
 
 ## Style
 We want to be able to customize the display of a song. The customization will be set on 2 levels: globally and per song.\
@@ -61,6 +61,10 @@ This feature is really important! It allow the musician to change the key of the
 This feature allow to automatically scroll down the page at a specific speed. ChordPro offer the duration meta-data that can be use to calculate the speed. If the duration is not specify, the user should be able to choose it (default value to 4:00). It would be also nice to have the possibility to increase/decrease the speed by a percentage. This is really interesting for training purpose.\
 We can also add a delay setting to delay the scrolling to allow the musician to be ready. We can also set a default delay (3 sec).\
 The page-turner is another possibility. A simple tap on the screen make it go one screen up/down. Nice if you don't like having the text moving all the time (but you need a hand). We could maybe link it to a pedal.
+
+## Show/Hide elements
+This feature allow the musician to hide chordpro elements that he/she does not want.\
+This is interesting for the **tabs** and eventually for the **comments**.
 
 ## Extra's
 ChordPro offer 2 meta-data's we could use: capo and tempo.\
