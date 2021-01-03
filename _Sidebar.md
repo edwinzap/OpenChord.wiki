@@ -1,4 +1,4 @@
-# [Home](Home)
-# [Project Goals](Project-goals)
-# [Features](Features)
+# [Overview](Overview)
+* [Project Goals](Project-goals)
+* [Features](Features)
 # [Development](Development)
