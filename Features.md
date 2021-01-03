@@ -50,20 +50,21 @@ The user will be able to choose in a set of colors. Custom colors is not really 
 We can offer the possibility to choose between a few font families. This is a non essential feature. This parameter will be applied globally.
 
 ## Transpose
-This feature is really important! It allow the musician to change the key of the song. Here is some important things to consider:
+This is an essential feature. It allows the musician to change the key of the song. Here is some important things to consider:
 * Show the current key
 * Allow to choose the mode. Example: Bb or A#
-* Transpose by respecting the key. If it's a sharp key then every chord should be sharp. Example: we can transpose this: from C `C Am F G` to Ab `Ab Fm Db Eb` or G# `G# E#m C# D#`. This is how it should be. One problem: the double sharp/flat notation. ChordPro doesn't seem to allow that. If it's really not possible, we can transform the chord in the corresponding flat/sharp mode chord (ex: F## => G)
+* Transpose by respecting the key. If it's a sharp key then every chord should be sharp.\
+Example: we can transpose from **C** `C Am F G` to **Ab** `Ab Fm Db Eb` or **G#** `G# E#m C# D#`. This is how it should be. One problem: the double sharp/flat notation. ChordPro doesn't seem to allow that. If it's really not possible, we can transform the chord in the corresponding flat/sharp mode chord (ex: F## => G)
 * Add a reset button and/or show the original key
 * Transpose by key instead of steps. One step can be two keys (cf. the example with C, Ab and G#)
 
 ## Auto-scroll / Page-turner
-This feature allow to automatically scroll down the page at a specific speed. ChordPro offer the duration meta-data that can be use to calculate the speed. If the duration is not specify, the user should be able to choose it (default value to 4:00). It would be also nice to have the possibility to increase/decrease the speed by a percentage. This is really interesting for training purpose.\
+Automatically scroll down the page at a specific speed. ChordPro has the duration meta-data that can be use to calculate the speed. If the duration is not specify, the user should be able to choose it (default value to 4:00). It would be also nice to have the possibility to increase/decrease the speed by a percentage. This is really interesting for training purpose.\
 We can also add a delay setting to delay the scrolling to allow the musician to be ready. We can also set a default delay (3 sec).\
 The page-turner is another possibility. A simple tap on the screen make it go one screen up/down. Nice if you don't like having the text moving all the time (but you need a hand). We could maybe link it to a pedal.
 
 ## Show/Hide elements
-This feature allow the musician to hide chordpro elements that he/she does not want.\
+Allow the musician to hide chordpro elements that he/she does not want.\
 This is interesting for the **tabs** and eventually for the **comments**.
 
 ## Extra's
