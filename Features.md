@@ -73,5 +73,5 @@ One feature could be to select which capo we want to use and transpose according
 We could use the tempo value to make a sound or a display change (flash, movement,...). Could be useful to know the speed of the song before starting to play (stress can make us going faster ^^)
 
 # Edit
-As mention before, the edit feature is not really meant to be in the App. But sometimes it's by playing the song that we detect small errors. We could then implement a basic editor for these small changes.
+As mention before, the edit feature is not really meant to be in the App. But sometimes it's by playing the song that we detect small errors. We can implement a basic editor for these small changes.
 This editor will simply be an editable text area. We can add a save button and a sync button to sync the changes with the online version (cf. API). 
