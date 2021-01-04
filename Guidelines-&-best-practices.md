@@ -11,7 +11,8 @@ Creating and using aliases avoid nested imports, path errors and improve the rea
 This project use Realm (mobile database). We need to separate the rendering (view) from the business logic (BU, Model).
 
 # Styling
-Global styling must be at one place (in the Styles directory). We have one file for each "type": color, typo, buttons, spacing. There is also an index file. See https://thoughtbot.com/blog/structure-for-styling-in-react-native for more information. It will allow us to easily implement features like *Themes* or *Night mode*.
+Global styling must be at one place (in the Styles directory). We have one file for each "type": color, typo, buttons, spacing. There is also an index file. See https://thoughtbot.com/blog/structure-for-styling-in-react-native for more information. It will allow us to easily implement features like *Themes* or *Night mode*.\
+For the themes, see https://www.reactnative.guide/8-styling/8.1-theme-variables.html
 
 # Naming conventions
 See https://unbug.gitbooks.io/react-native-training/content/45_naming_convention.html
