@@ -69,7 +69,7 @@ Allow the musician to hide chordpro elements that she does not want.\
 This is interesting for the **tabs** and eventually for the **comments**.
 
 ## Chord diagrams
-For beginners, it's always nice to be able to see the chord diagrams. We can show the chord diagram by tapping on a chord name. I wanted to make the app available for all musicians. If we choose to show the chords to the user then it would be nice to let her choose between guitar, ukulele and piano.
+For beginners, it's always nice to be able to see the chord diagrams. We can show the chord diagram by tapping on a chord name. I wanted to make the app available for all musicians. If we choose to show the chords to the user then it would be nice to let her choose between guitar, ukulele and piano.\
 
 ## Extra's
 ChordPro offer 2 meta-data's we could use: capo and tempo.\
