@@ -1,3 +1,4 @@
+# Table of contents
 * [Project structure](#project-structure)
 * [Aliases](#aliases)
 * [Database](#database)
