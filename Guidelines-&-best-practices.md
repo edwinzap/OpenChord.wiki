@@ -1,3 +1,9 @@
+* [Project structure](#project-structure)
+* [Aliases](#aliases)
+* [Database](#database)
+* [Styling](#styling)
+* [Naming conventions](#naming-conventions)
+
 # Project structure
 The structure of a project is essential to have a solid base to build on and allow the project to nicely scale.\
 See:
