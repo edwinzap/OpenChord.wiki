@@ -1,5 +1,5 @@
 # Accessible to any musician
-We want to make the usage of *ChordPro* files accessible to anyone. Create, import and read chordpro should be as easy as possible for people without any computer skills.
+We want to make the usage of ChordPro files accessible to any musician. Create, import and read chordpro should be as easy as possible without the need of computer skills. This App can be use with guitar, ukulele, piano,...
 
 # Free to use
 Our app is free to allow every musician to use it. There also will be no ads!
