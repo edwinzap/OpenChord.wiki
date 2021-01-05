@@ -17,3 +17,6 @@ This project use Realm (mobile database). We need to separate the rendering (vie
 
 # Naming conventions
 See https://unbug.gitbooks.io/react-native-training/content/45_naming_convention.html
+
+# Testing
+Every part of the code should be tested. We can use jtest to automate these tests. See https://reactnative.dev/docs/testing-overview
