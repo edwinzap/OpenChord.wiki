@@ -34,6 +34,7 @@ Reading the songs is the most important part! We need to:
 * [Transpose](#transpose)
 * [Auto-scroll](#auto-scroll--page-turner)
 * [Show/hide components (tabs, comments,...)](#showhide-elements)
+* [Chord diagrams](#chord-diagrams) 
 
 ## Style
 We want to be able to customize the display of a song. The customization will be set on 2 levels: globally and per song.\
@@ -64,8 +65,11 @@ We can also add a delay setting to delay the scrolling to allow the musician to 
 The page-turner is another possibility. A simple tap on the screen make it go one screen up/down. Nice if you don't like having the text moving all the time (but you need a hand). We could maybe link it to a pedal.
 
 ## Show/Hide elements
-Allow the musician to hide chordpro elements that he/she does not want.\
+Allow the musician to hide chordpro elements that she does not want.\
 This is interesting for the **tabs** and eventually for the **comments**.
+
+## Chord diagrams
+For beginners, it's always nice to be able to see the chord diagrams. We can show the chord diagram by tapping on a chord name. I wanted to make the app available for all musicians. If we choose to show the chords to the user then it would be nice to let her choose between guitar, ukulele and piano.
 
 ## Extra's
 ChordPro offer 2 meta-data's we could use: capo and tempo.\
